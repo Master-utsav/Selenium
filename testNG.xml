@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="My Test Suite">
+    <test name="My Test">
+        <classes>
+            <class name="AddCartRemoveCartTest">
+                <methods>
+                    <include name="init"/>
+                    <include name="testUserPassword"/>
+                    <include name="addToCartCheck"/>
+                    <include name="removeFromCart"/>
+                    <include name="cleanup"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
